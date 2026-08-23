@@ -18,15 +18,11 @@ A hands-on Microsoft lab demonstrating how permanent Global Administrator access
 
 ## Architecture
 
-```mermaid
-flowchart TD
-    A["Eligible administrator"] --> B["PIM activation request"]
-    B --> C["MFA and justification"]
-    C --> D["Approver decision"]
-    D -->|Approved| E["Temporary Global Administrator"]
-    D -->|Denied| F["No privileged access"]
-    E --> G["Automatic expiry"]
-```
+<p align="center">
+  <img src="./architecture-overview.png"
+       alt="Architecture showing Microsoft Entra PIM eligibility, approval, temporary Global Administrator access and automatic expiry"
+       width="1000">
+</p>
 
 ## Scenario
 
