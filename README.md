@@ -76,7 +76,7 @@ The lab validated the complete just-in-time privilege lifecycle from eligibility
 
 ## Technical Documentation
 
-[View the full technical documentation (PDF)](https://github.com/guyleonchen/-Microsoft-Entra-PIM-Just-in-Time-Administration/blob/main/Lab%2013%20-%20Microsoft%20Entra%20PIM%20Just-in-Time%20Administration..pdf)
+[View the full technical documentation (PDF)](https://github.com/guyleonchen/Entra-PIM-Just-in-Time-Administration/blob/main/Lab%2013%20-%20Microsoft%20Entra%20PIM%20Just-in-Time%20Administration..pdf)
 
 ---
 
